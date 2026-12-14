@@ -19,7 +19,13 @@
 
 ## [点击跳转🔗2d/3d定位/导航模块V3.0使用教程](https://github.com/weisama/slam_mode_book/tree/mode_v3.0)
 
-## [点击跳转🔗2d/3d定位/导航模块V2.0使用教程](https://github.com/weisama/slam_mode_book/tree/mode_v2.0)
+<table>
+  <tr>
+    <td style="border: 10px solid black; padding: 0;">
+      <img src="https://github.com/user-attachments/assets/f7190e50-7c80-4a85-ab9f-27bfe4532f6d" width="60%">
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -28,6 +34,8 @@
     </td>
   </tr>
 </table>
+
+## [点击跳转🔗2d/3d定位/导航模块V2.0使用教程](https://github.com/weisama/slam_mode_book/tree/mode_v2.0)
 
 ## 规格参数
 
