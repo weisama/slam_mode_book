@@ -22,7 +22,7 @@
 <table>
   <tr>
     <td style="border: 10px solid black; padding: 0;">
-      <img src="https://github.com/user-attachments/assets/f7190e50-7c80-4a85-ab9f-27bfe4532f6d" width="60%">
+      <img src="https://github.com/user-attachments/assets/f7190e50-7c80-4a85-ab9f-27bfe4532f6d" width="100%">
     </td>
   </tr>
 </table>
